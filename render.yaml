@@ -2,12 +2,8 @@ services:
   - type: web
     name: tawasa-matches
     runtime: docker
-    plan: starter
+    plan: free
     healthCheckPath: /api/health
-    disk:
-      name: tawasa-data
-      mountPath: /data
-      sizeGB: 1
     envVars:
       - key: PORT
         value: 4000
@@ -19,5 +15,5 @@ services:
         value: /data/uploads/avatars
       - key: TAWASA_JWT_SECRET
         generateValue: true
-      - key: FCM_SERVER_KEY
+      - key: FCM_SERVICE_ACCOUNT_JSON
         sync: false
