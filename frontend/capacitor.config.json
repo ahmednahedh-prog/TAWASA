@@ -1,0 +1,13 @@
+{
+  "appId": "com.tawasa.matches",
+  "appName": "تطبيق إدارة المباريات",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "http",
+    "cleartext": true
+  },
+  "android": {
+    "allowMixedContent": true,
+    "backgroundColor": "#04150e"
+  }
+}
